@@ -19,3 +19,4 @@
 * A way to lock the current selected card view
 * Error page
 * A way to enter cards quicker for things like cabbages and predation titans
+* Better toggle control for color filters. Opt in instead of opt out
