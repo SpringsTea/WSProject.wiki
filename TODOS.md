@@ -18,3 +18,4 @@
 ## Misc
 * A way to lock the current selected card view
 * Error page
+* A way to enter cards quicker for things like cabbages and predation titans
