@@ -1,0 +1,20 @@
+## User accounts
+* Emails for account creation and password recovery
+* Profile page
+* Deck ownership and claiming anonymous decks
+* Deck editing/forking
+
+## Deck Search
+* Searching decks by name, card contents and other filters
+* Default page showing new and hot decks
+
+## Deck Page
+* More stats about deck contents, like percentages and color distribution
+
+## Mobile
+* Size things better on mobile
+* A way to show selected card so you don't have to scroll to the bottom of the page each time
+
+## Misc
+* A way to lock the current selected card view
+* Error page
