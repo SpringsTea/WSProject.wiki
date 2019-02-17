@@ -1,3 +1,8 @@
+# Site
+* Official name and url for project
+* Logo
+* ssl cert
+
 ## User accounts
 * Emails for account creation and password recovery
 * Profile page
