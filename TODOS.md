@@ -12,6 +12,7 @@
 ## Deck Search
 * Searching decks by name, card contents and other filters
 * Default page showing new and hot decks
+* Filter out decks from search based on deck validation
 
 ## Deck Page
 * More stats about deck contents, like percentages and color distribution
@@ -25,3 +26,5 @@
 * Error page
 * A way to enter cards quicker for things like cabbages and predation titans
 * Better toggle control for color filters. Opt in instead of opt out
+* Fill out army map with known cards
+* Test validation rigorously
