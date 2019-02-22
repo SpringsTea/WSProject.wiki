@@ -2,6 +2,7 @@
 * Official name and url for project
 * Logo
 * ssl cert
+* Dark Theme
 
 ## User accounts
 * Emails for account creation and password recovery
