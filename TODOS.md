@@ -3,6 +3,7 @@
 * Logo
 * ssl cert
 * Dark Theme
+* Official English Translations
 
 ## User accounts
 * Emails for account creation and password recovery
@@ -17,6 +18,7 @@
 
 ## Deck Page
 * More stats about deck contents, like percentages and color distribution
+* Playtesting
 
 ## Mobile
 * Size things better on mobile
