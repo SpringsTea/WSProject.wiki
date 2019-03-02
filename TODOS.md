@@ -11,6 +11,9 @@
 * Deck ownership and claiming anonymous decks
 * Deck editing/forking
 
+## Deck Creation
+* Deck validation needs to take alt art cards into consideration
+
 ## Deck Search
 * Searching decks by name, card contents and other filters
 * Default page showing new and hot decks
