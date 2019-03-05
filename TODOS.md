@@ -5,6 +5,9 @@
 * Dark Theme
 * Official English Translations
 
+# Data
+* Different languages available for cards
+
 ## User accounts
 * Emails for account creation and password recovery
 * Profile page
